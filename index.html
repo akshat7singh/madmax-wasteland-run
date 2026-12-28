@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <title>MAD MAX · WASTELAND RUN — WebGL2</title>
+  <link rel="stylesheet" href="css/style.css?v=21">
+</head>
+<body>
+  <canvas id="gl" aria-label="3D wasteland driving game"></canvas>
+
+  <div id="storm-banner" class="storm-banner">◈ DUST STORM INBOUND · VOLUMETRIC FOG ◈</div>
+  <div id="countdown" class="countdown" aria-live="assertive"></div>
+
+  <div class="hud">
+    <div class="hud-block">
+      <div class="tag">INTERCEPTOR · V8</div>
+      <div class="readout"><span id="speed">0</span><small>KM/H</small></div>
+      <div class="nitro"><div id="nitro-fill"></div></div>
+      <div class="sub">NITRO <span id="score">00000</span> PTS</div>
+    </div>
+    <div class="hud-block right">
+      <div class="tag">WASTELAND RUN</div>
+      <div id="race-pos" class="gate">POS 1/4</div>
+      <div id="gate" class="sub">LAP 1 · GATE 1/8</div>
+      <div id="weather" class="sub">CLEAR SKY</div>
+      <div id="fps" class="sub dim">-- FPS</div>
+    </div>
+  </div>
+
+  <section id="fx-panel" class="fx-panel">
+    <button id="fx-toggle" class="fx-toggle">RENDER FX · 12/12 <span>▾</span></button>
+    <div id="fx-list" class="fx-list"></div>
+    <div class="fx-actions">
+      <button id="storm-btn">TRIGGER DUST STORM</button>
+      <button id="music-btn">MUSIC: ON</button>
+      <button id="pause-btn">PAUSE (P)</button>
+      <button id="reset-btn">RESET RUN (R)</button>
+    </div>
+  </section>
+
+  <footer class="controls">
+    <span><b>W A S D</b> / ARROWS · DRIVE</span>
+    <span><b>SHIFT / SPACE</b> · NITRO</span>
+    <span><b>J</b> · JUMP</span>
+    <span><b>T</b> · DUST STORM</span>
+    <span><b>P</b> · PAUSE</span>
+    <span><b>R</b> · RESET</span>
+    <span id="status" class="dim">INITIALISING…</span>
+  </footer>
+
+  <div id="intro" class="intro">
+    <div class="intro-card">
+      <div class="eyebrow">A PROCEDURAL WEBGL2 RENDERING SHOWCASE</div>
+      <h1>MAD MAX<br><em>WASTELAND RUN</em></h1>
+      <p>Drive the interceptor through dunes, rusted wrecks and a flooded salt flat.
+         Every one of the twelve rendering effects below is live in the engine and can be
+         switched on or off from the FX panel.</p>
+      <button id="drive-btn">IGNITION · START RACE</button>
+      <div class="keys">AERIAL SWEEP → 1 (FRONT 4 CARS) → 2 (OVERHEAD) → 3 (DRIVER POV) → GO! &nbsp;|&nbsp; WASD / ARROWS · DRIVE &nbsp;|&nbsp; SHIFT / SPACE · NITRO &nbsp;|&nbsp; J · JUMP &nbsp;|&nbsp; T · STORM</div>
+    </div>
+  </div>
+
+  <script src="js/math.js?v=21"></script>
+  <script src="js/noise.js?v=21"></script>
+  <script src="js/textures.js?v=21"></script>
+  <script src="js/geometry.js?v=21"></script>
+  <script src="js/shaders.js?v=21"></script>
+  <script src="js/world.js?v=21"></script>
+  <script src="js/audio.js?v=21"></script>
+  <script src="js/engine.js?v=21"></script>
+  <script src="js/main.js?v=21"></script>
+</body>
+</html>
